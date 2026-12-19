@@ -2,6 +2,12 @@
   "name": "b13/annotate-widget",
   "type": "typo3-cms-extension",
   "description": "Extension providing a TYPO3 Dashboard widget for b13/annotate",
+  "homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=annotate-widget",
+  "support": {
+    "docs": "https://github.com/b13/annotate-widget#readme",
+    "source": "https://github.com/b13/annotate-widget",
+    "issues": "https://github.com/b13/annotate-widget/issues"
+  },
   "require": {
     "typo3/cms-core": "^13.4 || ^14.1 || ^14.2.x-dev",
     "typo3/cms-dashboard": "^13.4 || ^14.1 || ^14.2.x-dev",
